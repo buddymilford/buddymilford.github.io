@@ -376,5 +376,89 @@
     "game_id": 3,
     "bowler_id": 2,
     "score": 148
+  },
+  {
+    "id": 54,
+    "date": "2026-11-19",
+    "game_id": 1,
+    "bowler_id": 4,
+    "score": 168
+  },
+  {
+    "id": 55,
+    "date": "2026-11-19",
+    "game_id": 2,
+    "bowler_id": 4,
+    "score": 145
+  },
+  {
+    "id": 56,
+    "date": "2026-11-19",
+    "game_id": 3,
+    "bowler_id": 4,
+    "score": 117
+  },
+  {
+    "id": 57,
+    "date": "2026-11-19",
+    "game_id": 1,
+    "bowler_id": 7,
+    "score": 98
+  },
+  {
+    "id": 58,
+    "date": "2026-11-19",
+    "game_id": 2,
+    "bowler_id": 7,
+    "score": 104
+  },
+  {
+    "id": 59,
+    "date": "2026-11-19",
+    "game_id": 3,
+    "bowler_id": 7,
+    "score": 111
+  },
+  {
+    "id": 60,
+    "date": "2026-11-19",
+    "game_id": 1,
+    "bowler_id": 1,
+    "score": 176
+  },
+  {
+    "id": 61,
+    "date": "2026-11-19",
+    "game_id": 2,
+    "bowler_id": 1,
+    "score": 120
+  },
+  {
+    "id": 62,
+    "date": "2026-11-19",
+    "game_id": 3,
+    "bowler_id": 1,
+    "score": 138
+  },
+  {
+    "id": 63,
+    "date": "2026-11-19",
+    "game_id": 1,
+    "bowler_id": 2,
+    "score": 222
+  },
+  {
+    "id": 64,
+    "date": "2026-11-19",
+    "game_id": 2,
+    "bowler_id": 2,
+    "score": 216
+  },
+  {
+    "id": 65,
+    "date": "2026-11-19",
+    "game_id": 3,
+    "bowler_id": 2,
+    "score": 156
   }
 ]
